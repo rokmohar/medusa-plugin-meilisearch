@@ -4,6 +4,14 @@ All notable changes to this project are documented in this file. The format is b
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.6.0] - 2026-12-21
+
+### Changed
+
+- Supports Medusa 2.25: peer dependencies move to `~2.25.0`.
+- The admin extension is built with Medusa 2.25's admin bundler.
+- Development dependencies updated to their latest versions compatible with Medusa 2.25, including awilix 14.
+
 ## [2.5.0] - 2026-11-24
 
 ### Changed

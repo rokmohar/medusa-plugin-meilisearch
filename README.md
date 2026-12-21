@@ -60,6 +60,7 @@ filled.
 
 | Plugin   | Medusa            | Meilisearch server | Node       |
 | -------- | ----------------- | ------------------ | ---------- |
+| `~2.6.0` | `2.25.x`          | `>= 1.20`          | `>= 22.12` |
 | `~2.5.0` | `2.23.x`          | `>= 1.20`          | `>= 22.12` |
 | `~2.4.0` | `2.22.x`          | `>= 1.20`          | `>= 22.12` |
 | `~2.3.0` | `2.21.1 – 2.21.x` | `>= 1.20`          | `>= 22.12` |
@@ -80,7 +81,8 @@ narrowed index settings to what every engine can honour, changed the seed functi
 documents, and took over index swapping. Engine-specific settings, localized indexes included, now live under
 `settings.provider_options.meilisearch`. Medusa 2.22 left the module unchanged; 2.4.0 moves the peer range to it.
 Medusa 2.23 left it unchanged too, but moved the admin to React 19 and Vite 8; 2.5.0 moves the peer range to it and is
-rebuilt with its admin bundler.
+rebuilt with its admin bundler. Medusa 2.24 and 2.25 only added `last_synced_at` to the index info; 2.6.0 moves the peer
+range to 2.25.
 
 Within the 2.21 line, 2.3.0 requires Medusa 2.21.1, the patch that shipped `POST /store/search` and
 `configureStoreSearch`.
